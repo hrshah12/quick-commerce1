@@ -1,0 +1,24 @@
+{
+  "name": "qc-railway-full",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "cd client && npm install",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "lru-cache": "^10.4.3",
+    "pino": "^9.0.0",
+    "zod": "^3.23.8",
+    "undici": "^6.19.8",
+    "node-html-parser": "^6.1.12",
+    "string-similarity": "^4.0.4"
+  }
+}
